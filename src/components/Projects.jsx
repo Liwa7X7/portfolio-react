@@ -11,10 +11,18 @@ const projects = [  {
     description:
       'Cross-platform mobile application with AI-based calorie tracking, nutrition insights, and personalized recommendations.',
     tech: ['React Native', 'TypeScript', 'Python', 'TensorFlow Lite', 'Firebase'],
-    image: randomImage('fitcalorie-main'),
-    images: [      getImage('fitcalorie1'),
-      getImage('fitcalorie2'),
-      getImage('fitcalorie3'),
+    image: getImage('login.png'),
+    images: [      getImage('loginarab.png'),
+      getImage('login.png'),
+      getImage('createaccount.png'),
+      getImage('createaccount2.png'),
+      getImage('scan.png'),
+      getImage('analysefod.png'),
+      getImage('history.png'),
+      getImage('suggestion.png'),
+      getImage('profile.png'),
+  
+
     ],
   },
   {
@@ -23,10 +31,15 @@ const projects = [  {
     description:
       'Real-time driver vigilance monitoring using computer vision and IoT hardware.',
     tech: ['Python', 'OpenCV', 'AI Models', 'Raspberry Pi', 'Arduino'],
-    image: randomImage('driver-main'),
-    images: [      randomImage('driver1'),
-      randomImage('driver2'),
-      randomImage('driver3'),
+    image: getImage('1.png'),
+    images: [      getImage('2.png'),
+      getImage('3.png'),
+      getImage('4.png'),
+      getImage('5.png'),
+      getImage('6.png'),
+      getImage('7.png'),
+      getImage('8.png'),
+      getImage('10.png'), 
     ],
   },
   {
